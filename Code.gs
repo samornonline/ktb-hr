@@ -7,7 +7,7 @@
 
 // ==================== 1. CONFIGURATION (แก้ไขเพียง 5 บรรทัดนี้) ====================
 const SHEET_ID = "1iWK6QAiREJvuq2uvyghhfVGK3-Bhh7c8HJI6dE71w8s";
-const WEB_APP_URL = "XXX";
+const WEB_APP_URL = "https://script.google.com/macros/s/AKfycbw1cksP992Jt-6QocZpysvYg7l8F51bVvzO3LlhO64qLU0hAM2VIfHcSSm_dtpTMMkO/exec";
 const FOLDER_ID = "1BtqqqDS3_Vrx6ttrJd0seYmvgm57Vzwc";
 // บัญชีผู้ดูแลระบบ (ชื่อผู้ใช้ : รหัสผ่าน 4 ตัว)
 const ADMIN_ACCOUNTS_ = {
